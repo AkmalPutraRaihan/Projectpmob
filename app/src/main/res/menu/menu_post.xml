@@ -1,0 +1,18 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/menu_maps"
+        android:title="Peta"
+        android:icon="@android:drawable/ic_dialog_map"
+        app:showAsAction="ifRoom"/>
+    <item
+        android:id="@+id/menu_edit"
+        android:title="Edit Post"
+        android:icon="@android:drawable/ic_menu_edit"
+        app:showAsAction="never"/>
+    <item
+        android:id="@+id/menu_delete"
+        android:title="Hapus Post"
+        android:icon="@android:drawable/ic_menu_delete"
+        app:showAsAction="never"/>
+</menu>

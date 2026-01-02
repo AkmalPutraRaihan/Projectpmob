@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "200961557946",
+    "firebase_url": "https://dbpmob-1346b-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "dbpmob-1346b",
+    "storage_bucket": "dbpmob-1346b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:200961557946:android:a8a3278ae441024ec24983",
+        "android_client_info": {
+          "package_name": "com.akmal.posttest8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1xesKHyTx12L1ufiIBebUlLySWBu8DHk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:200961557946:android:bb184f7735528bcec24983",
+        "android_client_info": {
+          "package_name": "com.akmal.prak8pmob"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1xesKHyTx12L1ufiIBebUlLySWBu8DHk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:200961557946:android:09c9a04802797d7fc24983",
+        "android_client_info": {
+          "package_name": "com.projectpmob"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1xesKHyTx12L1ufiIBebUlLySWBu8DHk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
